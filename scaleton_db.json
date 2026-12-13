@@ -1,0 +1,2866 @@
+{
+  "students": [
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1",
+      "name": "Student One",
+      "password": "123",
+      "username": "student1"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-2",
+      "name": "Student Two",
+      "password": "123",
+      "username": "student2"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794494899743",
+      "name": "ABD. KARIM PRISTYA NUR GHOZALI",
+      "password": "123",
+      "username": "220311608475"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794494912803",
+      "name": "ADELLA DESTY WIDY KURNIA",
+      "password": "123",
+      "username": "240311609191"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794494931317",
+      "name": "ANA SEPTRIANA",
+      "password": "123",
+      "username": "240311600170"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794494949104",
+      "name": "BACHTIAR BARRA YUDHA ROMADHON",
+      "password": "123",
+      "username": "240311601004\t"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794494965659",
+      "name": "DIAR AMIN PRIANTO",
+      "password": "123",
+      "username": "240311607738"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794494983234",
+      "name": "ERINNA PUTRI SALSABILA",
+      "password": "123",
+      "username": "240311600776"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794494994618",
+      "name": "FITRIATUL INNAYAH",
+      "password": "123",
+      "username": "240311607770"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794495009364",
+      "name": "GHAZWA FIKRATUN NISA",
+      "password": "123",
+      "username": "240311605362"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794495025191",
+      "name": "MAULIDA RAHMAWATI",
+      "password": "123",
+      "username": "240311605644"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794495036559",
+      "name": "MOHAMMAD ZAIDAN GINAN ILMAN",
+      "password": "123",
+      "username": "240311601776"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794495049674",
+      "name": "\tMUHAMMAD SANDI FAUZAN",
+      "password": "123",
+      "username": "240311605850\t"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794495062439",
+      "name": "MUTIARA DEWI TIMURRINI",
+      "password": "123",
+      "username": "240311605676"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794495077516",
+      "name": "NABILA PUTRI YASMINE",
+      "password": "123",
+      "username": "240311608337\t"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794495097514",
+      "name": "NIHAYATUL HAFIDZNI",
+      "password": "123",
+      "username": "240311605865"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794495111582",
+      "name": "SHOFIYYAH AWWALUR ROHMAH",
+      "password": "123",
+      "username": "240311601751"
+    },
+    {
+      "classGroup": "Grade 7-A",
+      "id": "std-1794495124057",
+      "name": "SITI AISYAH",
+      "password": "123",
+      "username": "240311604965"
+    }
+  ],
+  "materiList": [
+    {
+      "attachmentName": "SCALE.pdf",
+      "attachmentUrl": "/uploads/19cb0176_SCALE.pdf",
+      "category": "Basic Concepts",
+      "content": "Scale is the ratio between the distance shown on a map or drawing and the actual distance, used to enlarge or reduce the size of an object while maintaining its shape and proportions (e.g., area maps, house plans, building models, and photographs).",
+      "formula": "Scale = Distance on Drawing / Actual Distance  |  Actual Distance = Distance on Drawing / Scale  |  Distance on Drawing = Scale \u00d7 Actual Distance",
+      "id": "m-1",
+      "linkUrl": "http://shhyu2ye",
+      "title": "SCALE (Grade VII Students / Phase D / Semester II)"
+    }
+  ],
+  "meetings": [
+    {
+      "description": "Introduction to map scales, calculating real-word distances using ratios, and solving basic map reading problems.",
+      "id": "meet-1794491557665",
+      "instructions": "1.\tWork on all questions individually.\n2.\tChoose the one most appropriate answer from options A, B, C, and D.\n3.\tCheck that the units are consistent before doing any calculations.\n4.\tWrite down the calculation steps on the answer sheet for questions that require calculations.",
+      "materials": [],
+      "questions": [
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 1,
+          "explanation": "",
+          "id": "q-1794491895396",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "The actual distance and the area on the map",
+            "The distance on the map and the actual distance",
+            "The area on the map and the actual area",
+            "The length of the drawing and the width of the drawing"
+          ],
+          "question": "Scale on a map is the ratio between . . .?",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 2,
+          "explanation": "",
+          "id": "q-1794491988488",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "Changing the shape of the living room to fit the paper",
+            "Showing the size of the drawing without considering the actual size",
+            "Representing the actual size proportionally in a smaller size",
+            "Changing the length and width of the room using different ratios"
+          ],
+          "question": "A house plan shows that the length of the living room is 5 cm. The actual length of the living room is 10 m. The correct statement about the function of scale on this plan is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 2,
+          "explanation": "",
+          "id": "q-1794492036972",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "1.2 m",
+            "6 m",
+            "12 m",
+            "120 m"
+          ],
+          "question": "A house plan has a scale of 1 : 200. The distance between the bedroom and the kitchen on the plan is 6 cm. The actual distance between the two rooms is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 1,
+          "explanation": "",
+          "id": "q-1794492126979",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "700 m",
+            "7 km",
+            "70 km",
+            "700 km"
+          ],
+          "question": "On a tourist map with a scale of 1 : 100,000, the distance between the hotel and the beach is 7 cm. The actual distance between the hotel and the beach is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 2,
+          "explanation": "",
+          "id": "q-1794492176460",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "70 m",
+            "350 m",
+            "700 m",
+            "7.000 m"
+          ],
+          "question": "The distance between the library and the science laboratory on a school map is 3.5 cm. If the map scale is 1 : 20,000, the actual distance between the two places is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 1,
+          "explanation": "",
+          "id": "q-1794492216865",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "3 cm",
+            "5 cm",
+            "15 cm",
+            "45 cm"
+          ],
+          "question": "The actual distance between City A and City B is 15 km. If the map uses a scale of 1 : 300,000, the distance between the two cities on the map is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 1,
+          "explanation": "",
+          "id": "q-1794492252416",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "2 cm",
+            "4 cm",
+            "8 cm",
+            "16 cm"
+          ],
+          "question": "The actual length of a classroom is 8 m. If the room is drawn on a plan with a scale of 1 : 200, the length of the classroom on the plan is . . . ",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 1,
+          "explanation": "",
+          "id": "q-1794492337608",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "2 cm",
+            "4 cm",
+            "6 cm",
+            "8 cm"
+          ],
+          "question": "The actual distance between two villages is 24 km. If the two villages are drawn on a map with a scale of 1 : 600,000, the distance on the map is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 2,
+          "explanation": "",
+          "id": "q-1794492382714",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "1 : 20",
+            "1 : 100",
+            "1 : 200",
+            "1 : 800"
+          ],
+          "question": "The distance between two rooms on a plan is 4 cm, while the actual distance is 8 m. The scale of the plan is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 2,
+          "explanation": "",
+          "id": "q-1794492446396",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "1 : 50.000",
+            "1 : 250.000",
+            "1 : 500.000",
+            "1 : 5.000.000"
+          ],
+          "question": "The distance between two cities on a map is 5 cm. The actual distance between the two cities is 25 km. The scale of the map is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 2,
+          "explanation": "",
+          "id": "q-1794492480790",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "1 : 2",
+            "1 : 1",
+            "2 : 1",
+            "6 : 12"
+          ],
+          "question": "A drawing has a length of 12 cm, while the actual length of the object is 6 cm. The scale, as the ratio of the drawing length to the actual length, is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 2,
+          "explanation": "",
+          "id": "q-1794492592299",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "Map A shows a larger area with less detail",
+            "Map B shows a smaller area with more detail",
+            "Map A generally shows a smaller area with more detail",
+            "Both maps always show the same area and the same level of detail"
+          ],
+          "question": "Map A has a scale of 1 : 50,000, while Map B has a scale of 1 : 200,000. Both maps depict the same region. The correct statement is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 2,
+          "explanation": "",
+          "id": "q-1794492660781",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "Map A = 2 cm and Map B = 8 cm",
+            "Map A = 4 cm and Map B = 4 cm",
+            "Map A = 8 cm and Map B = 2 cm",
+            "Map A = 8 cm and Map B = 4 cm"
+          ],
+          "question": "The actual distance between City P and City Q is 4 km. Map A has a scale of 1 : 50.000, while Map B has a scale of 1 : 200.000. The distances on the two maps, respectively, are  . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 1,
+          "explanation": "",
+          "id": "q-1794492697191",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "4 cm",
+            "8 cm",
+            "20 cm",
+            "80 cm"
+          ],
+          "question": "A student wants to draw a plan of the school field whose actual length is 40 m. If the plan is drawn with a scale of 1 : 500, the length of the field that must be drawn is . . .",
+          "type": "pg"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 2,
+          "explanation": "",
+          "id": "q-1794492777675",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [
+            "True, because a larger scale denominator always produces a longer distance in the drawing",
+            "True, because both maps show the same region",
+            "False, because for the same actual distance, Map A produces a longer distance in the drawing",
+            "False, because the distance in the drawing is always equal to the actual distance"
+          ],
+          "question": "Two maps show the same region. Map A has a scale of 1 : 25,000, while Map B has a scale of 1 : 100,000. A student claims that Map B will show a longer distance in the drawing because the denominator of its scale is larger. The correct assessment of this claim is . . .",
+          "type": "pg"
+        }
+      ],
+      "timeLimit": 25,
+      "title": "Session 1: Map Scale "
+    }
+  ],
+  "homeworks": [
+    {
+      "description": "Scale, Grade 7 (Junior High School)",
+      "id": "hw-1794497994092",
+      "instructions": "1. Complete all questions individually. \n2. Write down the given information and what is being asked. \n3. Show your calculation steps clearly. \n4. Make sure all units are consistent before calculating. \n5. Write a conclusion for each answer.",
+      "materials": [],
+      "questions": [
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 0,
+          "explanation": "",
+          "id": "q-1794498715385",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [],
+          "question": "A family wants to renovate their house using a floor plan with a scale of 1:250. On the floor plan, the distance between the bedroom and the kitchen is 3,2 \ud835\udc50\ud835\udc5a, while the actual distance between the living room and the garage is 12 \ud835\udc5a. Answer the following questions! \na. Explain the meaning of the scale 1:250 on the floor plan! \nb. Determine the actual distance between the bedroom and the kitchen! \nc. Determine the distance on the floor plan between the living room and the garage! \nd. Why must the units of measurement be the same when calculating scale?",
+          "type": "essay"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 0,
+          "explanation": "",
+          "id": "q-1794499155103",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [],
+          "question": "On a tourist map, the distance between tourist destination A and tourist destination B is 6 \ud835\udc50\ud835\udc5a. The actual distance between these two destinations is 1,5 \ud835\udc58\ud835\udc5a. Answer the following questions! \na. Determine the scale of the map! \nb. If the actual distance between destination B and destination C is 2 \ud835\udc58\ud835\udc5a, determine the distance between these two destinations on the same map! \nc. A student enlarges a drawing so that its original length of 8 \ud835\udc50\ud835\udc5a becomes 12 \ud835\udc50\ud835\udc5a. Determine the scale factor and explain whether the drawing is enlarged or reduced! ",
+          "type": "essay"
+        },
+        {
+          "attachmentName": "",
+          "attachmentUrl": "",
+          "correct": 0,
+          "explanation": "",
+          "id": "q-1794499199122",
+          "keywords": [],
+          "linkUrl": "",
+          "maxPoints": 25,
+          "options": [],
+          "question": "Two maps represent the same region but use different scales. \n\u2022 Map A has a scale of 1: 50,000. \n\u2022 Map B has a scale of 1: 200,000. \n\u2022 The actual distance between City X and City Y is 6 \ud835\udc58\ud835\udc5a. \n\nAnswer the following questions! \na. Determine the distance between City X and City Y on Map A! \nb. Determine the distance between City X and City Y on Map B! \nc. Which map shows a longer distance on the drawing? Explain your reasoning! \nd. Which map can generally show a smaller area with more detail? Explain your answer! \ne. Why do the two maps show different distances on the drawing even though the actual distance between the two cities is the same? ",
+          "type": "essay"
+        }
+      ],
+      "timeLimit": 120,
+      "title": "Homework 1: Map Scale Practice Question"
+    }
+  ],
+  "submissions": [
+    {
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answers": {
+        "q-1794491895396": null,
+        "q-1794491988488": null,
+        "q-1794492036972": null,
+        "q-1794492126979": null,
+        "q-1794492176460": null,
+        "q-1794492216865": null,
+        "q-1794492252416": null,
+        "q-1794492337608": null,
+        "q-1794492382714": null,
+        "q-1794492446396": null,
+        "q-1794492480790": null,
+        "q-1794492592299": null,
+        "q-1794492660781": null,
+        "q-1794492697191": null,
+        "q-1794492777675": null
+      },
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "feedback": "Instant auto-graded successfully.",
+      "generalNote": "Conceptual mastery is solid!",
+      "graded": true,
+      "id": "sub-1794495346946",
+      "meetingId": "meet-1794491557665",
+      "optionOrders": {
+        "q-1794491895396": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794491988488": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "q-1794492036972": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794492126979": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "q-1794492176460": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "q-1794492216865": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "q-1794492252416": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "q-1794492337608": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794492382714": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "q-1794492446396": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "q-1794492480790": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "q-1794492592299": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "q-1794492660781": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794492697191": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "q-1794492777675": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Incorrect option or keyword mismatch.",
+        "q-1794491988488": "Incorrect option or keyword mismatch.",
+        "q-1794492036972": "Incorrect option or keyword mismatch.",
+        "q-1794492126979": "Incorrect option or keyword mismatch.",
+        "q-1794492176460": "Incorrect option or keyword mismatch.",
+        "q-1794492216865": "Incorrect option or keyword mismatch.",
+        "q-1794492252416": "Incorrect option or keyword mismatch.",
+        "q-1794492337608": "Incorrect option or keyword mismatch.",
+        "q-1794492382714": "Incorrect option or keyword mismatch.",
+        "q-1794492446396": "Incorrect option or keyword mismatch.",
+        "q-1794492480790": "Incorrect option or keyword mismatch.",
+        "q-1794492592299": "Incorrect option or keyword mismatch.",
+        "q-1794492660781": "Incorrect option or keyword mismatch.",
+        "q-1794492697191": "Incorrect option or keyword mismatch.",
+        "q-1794492777675": "Incorrect option or keyword mismatch."
+      },
+      "qScores": {
+        "q-1794491895396": 0,
+        "q-1794491988488": 0,
+        "q-1794492036972": 0,
+        "q-1794492126979": 0,
+        "q-1794492176460": 0,
+        "q-1794492216865": 0,
+        "q-1794492252416": 0,
+        "q-1794492337608": 0,
+        "q-1794492382714": 0,
+        "q-1794492446396": 0,
+        "q-1794492480790": 0,
+        "q-1794492592299": 0,
+        "q-1794492660781": 0,
+        "q-1794492697191": 0,
+        "q-1794492777675": 0
+      },
+      "questionOrder": [
+        "q-1794492216865",
+        "q-1794492592299",
+        "q-1794492480790",
+        "q-1794492337608",
+        "q-1794492382714",
+        "q-1794492036972",
+        "q-1794492446396",
+        "q-1794491895396",
+        "q-1794492252416",
+        "q-1794492126979",
+        "q-1794492777675",
+        "q-1794491988488",
+        "q-1794492176460",
+        "q-1794492697191",
+        "q-1794492660781"
+      ],
+      "score": 0,
+      "studentId": "std-1",
+      "submittedAt": "11/12/26, 9:55 PM"
+    },
+    {
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answers": {
+        "q-1794491895396": "1",
+        "q-1794491988488": "0",
+        "q-1794492036972": "1",
+        "q-1794492126979": "1",
+        "q-1794492176460": "2",
+        "q-1794492216865": "1",
+        "q-1794492252416": "3",
+        "q-1794492337608": "3",
+        "q-1794492382714": "2",
+        "q-1794492446396": "3",
+        "q-1794492480790": "0",
+        "q-1794492592299": "3",
+        "q-1794492660781": "2",
+        "q-1794492697191": "2",
+        "q-1794492777675": "2"
+      },
+      "category": "lkpd",
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "feedback": "Instant auto-graded successfully.",
+      "generalNote": "Conceptual mastery is solid!",
+      "graded": true,
+      "id": "sub-1794530946004",
+      "meetingId": "meet-1794491557665",
+      "optionOrders": {
+        "q-1794491895396": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "q-1794491988488": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "q-1794492036972": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "q-1794492126979": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "q-1794492176460": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "q-1794492216865": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "q-1794492252416": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "q-1794492337608": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794492382714": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "q-1794492446396": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "q-1794492480790": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "q-1794492592299": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "q-1794492660781": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "q-1794492697191": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794492777675": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Accurate.",
+        "q-1794491988488": "Incorrect option or keyword mismatch.",
+        "q-1794492036972": "Incorrect option or keyword mismatch.",
+        "q-1794492126979": "Accurate.",
+        "q-1794492176460": "Accurate.",
+        "q-1794492216865": "Accurate.",
+        "q-1794492252416": "Incorrect option or keyword mismatch.",
+        "q-1794492337608": "Incorrect option or keyword mismatch.",
+        "q-1794492382714": "Accurate.",
+        "q-1794492446396": "Incorrect option or keyword mismatch.",
+        "q-1794492480790": "Incorrect option or keyword mismatch.",
+        "q-1794492592299": "Incorrect option or keyword mismatch.",
+        "q-1794492660781": "Accurate.",
+        "q-1794492697191": "Incorrect option or keyword mismatch.",
+        "q-1794492777675": "Accurate."
+      },
+      "qScores": {
+        "q-1794491895396": 25,
+        "q-1794491988488": 0,
+        "q-1794492036972": 0,
+        "q-1794492126979": 25,
+        "q-1794492176460": 25,
+        "q-1794492216865": 25,
+        "q-1794492252416": 0,
+        "q-1794492337608": 0,
+        "q-1794492382714": 25,
+        "q-1794492446396": 0,
+        "q-1794492480790": 0,
+        "q-1794492592299": 0,
+        "q-1794492660781": 25,
+        "q-1794492697191": 0,
+        "q-1794492777675": 25
+      },
+      "questionOrder": [
+        "q-1794492252416",
+        "q-1794492660781",
+        "q-1794492126979",
+        "q-1794492382714",
+        "q-1794492777675",
+        "q-1794492216865",
+        "q-1794492036972",
+        "q-1794492697191",
+        "q-1794492446396",
+        "q-1794492592299",
+        "q-1794491895396",
+        "q-1794492480790",
+        "q-1794491988488",
+        "q-1794492337608",
+        "q-1794492176460"
+      ],
+      "score": 47,
+      "studentId": "std-2",
+      "submittedAt": "11/13/26, 7:49 AM"
+    },
+    {
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answers": {
+        "q-1794491895396": "0",
+        "q-1794491988488": "2",
+        "q-1794492036972": "2",
+        "q-1794492126979": "3",
+        "q-1794492176460": "2",
+        "q-1794492216865": "1",
+        "q-1794492252416": "3",
+        "q-1794492337608": "1",
+        "q-1794492382714": "2",
+        "q-1794492446396": "2",
+        "q-1794492480790": "2",
+        "q-1794492592299": "2",
+        "q-1794492660781": "2",
+        "q-1794492697191": "1",
+        "q-1794492777675": "2"
+      },
+      "category": "lkpd",
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "feedback": "Instant auto-graded successfully.",
+      "generalNote": "Conceptual mastery is solid!",
+      "graded": true,
+      "id": "sub-1794532639997",
+      "meetingId": "meet-1794491557665",
+      "optionOrders": {
+        "q-1794491895396": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "q-1794491988488": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "q-1794492036972": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "q-1794492126979": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "q-1794492176460": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "q-1794492216865": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "q-1794492252416": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "q-1794492337608": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "q-1794492382714": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "q-1794492446396": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794492480790": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "q-1794492592299": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "q-1794492660781": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "q-1794492697191": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "q-1794492777675": [
+          2,
+          1,
+          3,
+          0
+        ]
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Incorrect option or keyword mismatch.",
+        "q-1794491988488": "Accurate.",
+        "q-1794492036972": "Accurate.",
+        "q-1794492126979": "Incorrect option or keyword mismatch.",
+        "q-1794492176460": "Accurate.",
+        "q-1794492216865": "Accurate.",
+        "q-1794492252416": "Incorrect option or keyword mismatch.",
+        "q-1794492337608": "Accurate.",
+        "q-1794492382714": "Accurate.",
+        "q-1794492446396": "Accurate.",
+        "q-1794492480790": "Accurate.",
+        "q-1794492592299": "Accurate.",
+        "q-1794492660781": "Accurate.",
+        "q-1794492697191": "Accurate.",
+        "q-1794492777675": "Accurate."
+      },
+      "qScores": {
+        "q-1794491895396": 0,
+        "q-1794491988488": 25,
+        "q-1794492036972": 25,
+        "q-1794492126979": 0,
+        "q-1794492176460": 25,
+        "q-1794492216865": 25,
+        "q-1794492252416": 0,
+        "q-1794492337608": 25,
+        "q-1794492382714": 25,
+        "q-1794492446396": 25,
+        "q-1794492480790": 25,
+        "q-1794492592299": 25,
+        "q-1794492660781": 25,
+        "q-1794492697191": 25,
+        "q-1794492777675": 25
+      },
+      "questionOrder": [
+        "q-1794491895396",
+        "q-1794492592299",
+        "q-1794492252416",
+        "q-1794492126979",
+        "q-1794492382714",
+        "q-1794492660781",
+        "q-1794492216865",
+        "q-1794492446396",
+        "q-1794492176460",
+        "q-1794492777675",
+        "q-1794492036972",
+        "q-1794492480790",
+        "q-1794492337608",
+        "q-1794492697191",
+        "q-1794491988488"
+      ],
+      "score": 80,
+      "studentId": "std-1794494994618",
+      "submittedAt": "11/13/26, 8:17 AM"
+    },
+    {
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answers": {
+        "q-1794491895396": "1",
+        "q-1794491988488": "2",
+        "q-1794492036972": "2",
+        "q-1794492126979": "1",
+        "q-1794492176460": "2",
+        "q-1794492216865": "3",
+        "q-1794492252416": "1",
+        "q-1794492337608": "1",
+        "q-1794492382714": "2",
+        "q-1794492446396": "2",
+        "q-1794492480790": "2",
+        "q-1794492592299": "2",
+        "q-1794492660781": "2",
+        "q-1794492697191": "2",
+        "q-1794492777675": "2"
+      },
+      "category": "lkpd",
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "feedback": "Instant auto-graded successfully.",
+      "generalNote": "Conceptual mastery is solid!",
+      "graded": true,
+      "id": "sub-1794532685845",
+      "meetingId": "meet-1794491557665",
+      "optionOrders": {
+        "q-1794491895396": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794491988488": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "q-1794492036972": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "q-1794492126979": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "q-1794492176460": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794492216865": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "q-1794492252416": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "q-1794492337608": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "q-1794492382714": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "q-1794492446396": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "q-1794492480790": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "q-1794492592299": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "q-1794492660781": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "q-1794492697191": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "q-1794492777675": [
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Accurate.",
+        "q-1794491988488": "Accurate.",
+        "q-1794492036972": "Accurate.",
+        "q-1794492126979": "Accurate.",
+        "q-1794492176460": "Accurate.",
+        "q-1794492216865": "Incorrect option or keyword mismatch.",
+        "q-1794492252416": "Accurate.",
+        "q-1794492337608": "Accurate.",
+        "q-1794492382714": "Accurate.",
+        "q-1794492446396": "Accurate.",
+        "q-1794492480790": "Accurate.",
+        "q-1794492592299": "Accurate.",
+        "q-1794492660781": "Accurate.",
+        "q-1794492697191": "Incorrect option or keyword mismatch.",
+        "q-1794492777675": "Accurate."
+      },
+      "qScores": {
+        "q-1794491895396": 25,
+        "q-1794491988488": 25,
+        "q-1794492036972": 25,
+        "q-1794492126979": 25,
+        "q-1794492176460": 25,
+        "q-1794492216865": 0,
+        "q-1794492252416": 25,
+        "q-1794492337608": 25,
+        "q-1794492382714": 25,
+        "q-1794492446396": 25,
+        "q-1794492480790": 25,
+        "q-1794492592299": 25,
+        "q-1794492660781": 25,
+        "q-1794492697191": 0,
+        "q-1794492777675": 25
+      },
+      "questionOrder": [
+        "q-1794492480790",
+        "q-1794492660781",
+        "q-1794492036972",
+        "q-1794492252416",
+        "q-1794491988488",
+        "q-1794492176460",
+        "q-1794492337608",
+        "q-1794492777675",
+        "q-1794492382714",
+        "q-1794491895396",
+        "q-1794492126979",
+        "q-1794492592299",
+        "q-1794492446396",
+        "q-1794492697191",
+        "q-1794492216865"
+      ],
+      "score": 87,
+      "studentId": "std-1794495009364",
+      "submittedAt": "11/13/26, 8:18 AM"
+    },
+    {
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answers": {
+        "q-1794491895396": "2",
+        "q-1794491988488": "0",
+        "q-1794492036972": "0",
+        "q-1794492126979": "1",
+        "q-1794492176460": "3",
+        "q-1794492216865": "3",
+        "q-1794492252416": "3",
+        "q-1794492337608": "1",
+        "q-1794492382714": "2",
+        "q-1794492446396": "2",
+        "q-1794492480790": "0",
+        "q-1794492592299": "2",
+        "q-1794492660781": "0",
+        "q-1794492697191": "1",
+        "q-1794492777675": "0"
+      },
+      "category": "lkpd",
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "feedback": "Instant auto-graded successfully.",
+      "generalNote": "Conceptual mastery is solid!",
+      "graded": true,
+      "id": "sub-1794532768269",
+      "meetingId": "meet-1794491557665",
+      "optionOrders": {
+        "q-1794491895396": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "q-1794491988488": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "q-1794492036972": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794492126979": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "q-1794492176460": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "q-1794492216865": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "q-1794492252416": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "q-1794492337608": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794492382714": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794492446396": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "q-1794492480790": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "q-1794492592299": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794492660781": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "q-1794492697191": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "q-1794492777675": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Incorrect option or keyword mismatch.",
+        "q-1794491988488": "Incorrect option or keyword mismatch.",
+        "q-1794492036972": "Incorrect option or keyword mismatch.",
+        "q-1794492126979": "Accurate.",
+        "q-1794492176460": "Incorrect option or keyword mismatch.",
+        "q-1794492216865": "Incorrect option or keyword mismatch.",
+        "q-1794492252416": "Incorrect option or keyword mismatch.",
+        "q-1794492337608": "Accurate.",
+        "q-1794492382714": "Accurate.",
+        "q-1794492446396": "Accurate.",
+        "q-1794492480790": "Incorrect option or keyword mismatch.",
+        "q-1794492592299": "Accurate.",
+        "q-1794492660781": "Incorrect option or keyword mismatch.",
+        "q-1794492697191": "Accurate.",
+        "q-1794492777675": "Incorrect option or keyword mismatch."
+      },
+      "qScores": {
+        "q-1794491895396": 0,
+        "q-1794491988488": 0,
+        "q-1794492036972": 0,
+        "q-1794492126979": 25,
+        "q-1794492176460": 0,
+        "q-1794492216865": 0,
+        "q-1794492252416": 0,
+        "q-1794492337608": 25,
+        "q-1794492382714": 25,
+        "q-1794492446396": 25,
+        "q-1794492480790": 0,
+        "q-1794492592299": 25,
+        "q-1794492660781": 0,
+        "q-1794492697191": 25,
+        "q-1794492777675": 0
+      },
+      "questionOrder": [
+        "q-1794492777675",
+        "q-1794492382714",
+        "q-1794492592299",
+        "q-1794492252416",
+        "q-1794492126979",
+        "q-1794492337608",
+        "q-1794492036972",
+        "q-1794492697191",
+        "q-1794491895396",
+        "q-1794492176460",
+        "q-1794492660781",
+        "q-1794492446396",
+        "q-1794492480790",
+        "q-1794491988488",
+        "q-1794492216865"
+      ],
+      "score": 40,
+      "studentId": "std-1794495036559",
+      "submittedAt": "11/13/26, 8:19 AM"
+    },
+    {
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answers": {
+        "q-1794491895396": "0",
+        "q-1794491988488": "2",
+        "q-1794492036972": "2",
+        "q-1794492126979": "1",
+        "q-1794492176460": "2",
+        "q-1794492216865": "3",
+        "q-1794492252416": "1",
+        "q-1794492337608": "1",
+        "q-1794492382714": "2",
+        "q-1794492446396": "2",
+        "q-1794492480790": "0",
+        "q-1794492592299": "1",
+        "q-1794492660781": "0",
+        "q-1794492697191": "1",
+        "q-1794492777675": "0"
+      },
+      "category": "lkpd",
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "feedback": "Instant auto-graded successfully.",
+      "generalNote": "Conceptual mastery is solid!",
+      "graded": true,
+      "id": "sub-1794532780198",
+      "meetingId": "meet-1794491557665",
+      "optionOrders": {
+        "q-1794491895396": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "q-1794491988488": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "q-1794492036972": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "q-1794492126979": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "q-1794492176460": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "q-1794492216865": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "q-1794492252416": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "q-1794492337608": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "q-1794492382714": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "q-1794492446396": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "q-1794492480790": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "q-1794492592299": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794492660781": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794492697191": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "q-1794492777675": [
+          1,
+          2,
+          0,
+          3
+        ]
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Incorrect option or keyword mismatch.",
+        "q-1794491988488": "Accurate.",
+        "q-1794492036972": "Accurate.",
+        "q-1794492126979": "Accurate.",
+        "q-1794492176460": "Accurate.",
+        "q-1794492216865": "Incorrect option or keyword mismatch.",
+        "q-1794492252416": "Accurate.",
+        "q-1794492337608": "Accurate.",
+        "q-1794492382714": "Accurate.",
+        "q-1794492446396": "Accurate.",
+        "q-1794492480790": "Incorrect option or keyword mismatch.",
+        "q-1794492592299": "Incorrect option or keyword mismatch.",
+        "q-1794492660781": "Incorrect option or keyword mismatch.",
+        "q-1794492697191": "Accurate.",
+        "q-1794492777675": "Incorrect option or keyword mismatch."
+      },
+      "qScores": {
+        "q-1794491895396": 0,
+        "q-1794491988488": 25,
+        "q-1794492036972": 25,
+        "q-1794492126979": 25,
+        "q-1794492176460": 25,
+        "q-1794492216865": 0,
+        "q-1794492252416": 25,
+        "q-1794492337608": 25,
+        "q-1794492382714": 25,
+        "q-1794492446396": 25,
+        "q-1794492480790": 0,
+        "q-1794492592299": 0,
+        "q-1794492660781": 0,
+        "q-1794492697191": 25,
+        "q-1794492777675": 0
+      },
+      "questionOrder": [
+        "q-1794492660781",
+        "q-1794492592299",
+        "q-1794492252416",
+        "q-1794492337608",
+        "q-1794492446396",
+        "q-1794492382714",
+        "q-1794492126979",
+        "q-1794492697191",
+        "q-1794492176460",
+        "q-1794492777675",
+        "q-1794491988488",
+        "q-1794492036972",
+        "q-1794492480790",
+        "q-1794492216865",
+        "q-1794491895396"
+      ],
+      "score": 60,
+      "studentId": "std-1794495111582",
+      "submittedAt": "11/13/26, 8:19 AM"
+    },
+    {
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "17945323665512024884540375525600.jpg",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "/uploads/024571f2_17945323665512024884540375525600.jpg",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answers": {
+        "q-1794491895396": "1",
+        "q-1794491988488": "2",
+        "q-1794492036972": "2",
+        "q-1794492126979": "1",
+        "q-1794492176460": "2",
+        "q-1794492216865": "1",
+        "q-1794492252416": "1",
+        "q-1794492337608": "1",
+        "q-1794492382714": "2",
+        "q-1794492446396": "2",
+        "q-1794492480790": "2",
+        "q-1794492592299": "2",
+        "q-1794492660781": "2",
+        "q-1794492697191": "1",
+        "q-1794492777675": "2"
+      },
+      "category": "lkpd",
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "feedback": "Instant auto-graded successfully.",
+      "generalNote": "Conceptual mastery is solid!",
+      "graded": true,
+      "id": "sub-1794532831319",
+      "meetingId": "meet-1794491557665",
+      "optionOrders": {
+        "q-1794491895396": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "q-1794491988488": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "q-1794492036972": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "q-1794492126979": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "q-1794492176460": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "q-1794492216865": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "q-1794492252416": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794492337608": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794492382714": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794492446396": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "q-1794492480790": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "q-1794492592299": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "q-1794492660781": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "q-1794492697191": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "q-1794492777675": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Accurate.",
+        "q-1794491988488": "Accurate.",
+        "q-1794492036972": "Accurate.",
+        "q-1794492126979": "Accurate.",
+        "q-1794492176460": "Accurate.",
+        "q-1794492216865": "Accurate.",
+        "q-1794492252416": "Accurate.",
+        "q-1794492337608": "Accurate.",
+        "q-1794492382714": "Accurate.",
+        "q-1794492446396": "Accurate.",
+        "q-1794492480790": "Accurate.",
+        "q-1794492592299": "Accurate.",
+        "q-1794492660781": "Accurate.",
+        "q-1794492697191": "Accurate.",
+        "q-1794492777675": "Accurate."
+      },
+      "qScores": {
+        "q-1794491895396": 25,
+        "q-1794491988488": 25,
+        "q-1794492036972": 25,
+        "q-1794492126979": 25,
+        "q-1794492176460": 25,
+        "q-1794492216865": 25,
+        "q-1794492252416": 25,
+        "q-1794492337608": 25,
+        "q-1794492382714": 25,
+        "q-1794492446396": 25,
+        "q-1794492480790": 25,
+        "q-1794492592299": 25,
+        "q-1794492660781": 25,
+        "q-1794492697191": 25,
+        "q-1794492777675": 25
+      },
+      "questionOrder": [
+        "q-1794492036972",
+        "q-1794491895396",
+        "q-1794492777675",
+        "q-1794492126979",
+        "q-1794492592299",
+        "q-1794491988488",
+        "q-1794492697191",
+        "q-1794492446396",
+        "q-1794492480790",
+        "q-1794492216865",
+        "q-1794492337608",
+        "q-1794492252416",
+        "q-1794492176460",
+        "q-1794492660781",
+        "q-1794492382714"
+      ],
+      "score": 100,
+      "studentId": "std-1794494912803",
+      "submittedAt": "11/13/26, 8:20 AM"
+    },
+    {
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answers": {
+        "q-1794491895396": "1",
+        "q-1794491988488": "2",
+        "q-1794492036972": "3",
+        "q-1794492126979": "0",
+        "q-1794492176460": "2",
+        "q-1794492216865": "1",
+        "q-1794492252416": "1",
+        "q-1794492337608": "0",
+        "q-1794492382714": "2",
+        "q-1794492446396": "2",
+        "q-1794492480790": "0",
+        "q-1794492592299": "1",
+        "q-1794492660781": "3",
+        "q-1794492697191": "1",
+        "q-1794492777675": "1"
+      },
+      "category": "lkpd",
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "feedback": "Instant auto-graded successfully.",
+      "generalNote": "Conceptual mastery is solid!",
+      "graded": true,
+      "id": "sub-1794532832374",
+      "meetingId": "meet-1794491557665",
+      "optionOrders": {
+        "q-1794491895396": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "q-1794491988488": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "q-1794492036972": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "q-1794492126979": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "q-1794492176460": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "q-1794492216865": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "q-1794492252416": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "q-1794492337608": [
+          2,
+          3,
+          1,
+          0
+        ],
+        "q-1794492382714": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "q-1794492446396": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "q-1794492480790": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "q-1794492592299": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "q-1794492660781": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "q-1794492697191": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "q-1794492777675": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Accurate.",
+        "q-1794491988488": "Accurate.",
+        "q-1794492036972": "Incorrect option or keyword mismatch.",
+        "q-1794492126979": "Incorrect option or keyword mismatch.",
+        "q-1794492176460": "Accurate.",
+        "q-1794492216865": "Accurate.",
+        "q-1794492252416": "Accurate.",
+        "q-1794492337608": "Incorrect option or keyword mismatch.",
+        "q-1794492382714": "Accurate.",
+        "q-1794492446396": "Accurate.",
+        "q-1794492480790": "Incorrect option or keyword mismatch.",
+        "q-1794492592299": "Incorrect option or keyword mismatch.",
+        "q-1794492660781": "Incorrect option or keyword mismatch.",
+        "q-1794492697191": "Accurate.",
+        "q-1794492777675": "Incorrect option or keyword mismatch."
+      },
+      "qScores": {
+        "q-1794491895396": 25,
+        "q-1794491988488": 25,
+        "q-1794492036972": 0,
+        "q-1794492126979": 0,
+        "q-1794492176460": 25,
+        "q-1794492216865": 25,
+        "q-1794492252416": 25,
+        "q-1794492337608": 0,
+        "q-1794492382714": 25,
+        "q-1794492446396": 25,
+        "q-1794492480790": 0,
+        "q-1794492592299": 0,
+        "q-1794492660781": 0,
+        "q-1794492697191": 25,
+        "q-1794492777675": 0
+      },
+      "questionOrder": [
+        "q-1794492382714",
+        "q-1794492446396",
+        "q-1794492216865",
+        "q-1794492697191",
+        "q-1794492252416",
+        "q-1794491895396",
+        "q-1794492660781",
+        "q-1794492777675",
+        "q-1794492036972",
+        "q-1794492480790",
+        "q-1794492592299",
+        "q-1794491988488",
+        "q-1794492176460",
+        "q-1794492337608",
+        "q-1794492126979"
+      ],
+      "score": 53,
+      "studentId": "std-1794494899743",
+      "submittedAt": "11/13/26, 8:20 AM"
+    },
+    {
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answers": {
+        "q-1794491895396": "0",
+        "q-1794491988488": "0",
+        "q-1794492036972": "0",
+        "q-1794492126979": "1",
+        "q-1794492176460": "2",
+        "q-1794492216865": "1",
+        "q-1794492252416": "3",
+        "q-1794492337608": "1",
+        "q-1794492382714": "3",
+        "q-1794492446396": "3",
+        "q-1794492480790": "1",
+        "q-1794492592299": "3",
+        "q-1794492660781": "3",
+        "q-1794492697191": "1",
+        "q-1794492777675": "3"
+      },
+      "category": "lkpd",
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "feedback": "Instant auto-graded successfully.",
+      "generalNote": "Conceptual mastery is solid!",
+      "graded": true,
+      "id": "sub-1794532846427",
+      "meetingId": "meet-1794491557665",
+      "optionOrders": {
+        "q-1794491895396": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "q-1794491988488": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "q-1794492036972": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "q-1794492126979": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "q-1794492176460": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "q-1794492216865": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "q-1794492252416": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "q-1794492337608": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "q-1794492382714": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "q-1794492446396": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "q-1794492480790": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "q-1794492592299": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "q-1794492660781": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "q-1794492697191": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "q-1794492777675": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Incorrect option or keyword mismatch.",
+        "q-1794491988488": "Incorrect option or keyword mismatch.",
+        "q-1794492036972": "Incorrect option or keyword mismatch.",
+        "q-1794492126979": "Accurate.",
+        "q-1794492176460": "Accurate.",
+        "q-1794492216865": "Accurate.",
+        "q-1794492252416": "Incorrect option or keyword mismatch.",
+        "q-1794492337608": "Accurate.",
+        "q-1794492382714": "Incorrect option or keyword mismatch.",
+        "q-1794492446396": "Incorrect option or keyword mismatch.",
+        "q-1794492480790": "Incorrect option or keyword mismatch.",
+        "q-1794492592299": "Incorrect option or keyword mismatch.",
+        "q-1794492660781": "Incorrect option or keyword mismatch.",
+        "q-1794492697191": "Accurate.",
+        "q-1794492777675": "Incorrect option or keyword mismatch."
+      },
+      "qScores": {
+        "q-1794491895396": 0,
+        "q-1794491988488": 0,
+        "q-1794492036972": 0,
+        "q-1794492126979": 25,
+        "q-1794492176460": 25,
+        "q-1794492216865": 25,
+        "q-1794492252416": 0,
+        "q-1794492337608": 25,
+        "q-1794492382714": 0,
+        "q-1794492446396": 0,
+        "q-1794492480790": 0,
+        "q-1794492592299": 0,
+        "q-1794492660781": 0,
+        "q-1794492697191": 25,
+        "q-1794492777675": 0
+      },
+      "questionOrder": [
+        "q-1794492337608",
+        "q-1794492176460",
+        "q-1794492126979",
+        "q-1794492592299",
+        "q-1794492036972",
+        "q-1794492777675",
+        "q-1794491895396",
+        "q-1794492216865",
+        "q-1794492382714",
+        "q-1794492697191",
+        "q-1794492252416",
+        "q-1794492480790",
+        "q-1794492446396",
+        "q-1794492660781",
+        "q-1794491988488"
+      ],
+      "score": 33,
+      "studentId": "std-1794495025191",
+      "submittedAt": "11/13/26, 8:20 AM"
+    },
+    {
+      "id": "sub-1794532851696",
+      "studentId": "std-1794495124057",
+      "category": "lkpd",
+      "meetingId": "meet-1794491557665",
+      "submittedAt": "11/13/26, 8:20 AM",
+      "questionOrder": [
+        "q-1794492126979",
+        "q-1794492176460",
+        "q-1794492777675",
+        "q-1794492446396",
+        "q-1794491895396",
+        "q-1794492592299",
+        "q-1794491988488",
+        "q-1794492216865",
+        "q-1794492337608",
+        "q-1794492660781",
+        "q-1794492252416",
+        "q-1794492480790",
+        "q-1794492697191",
+        "q-1794492036972",
+        "q-1794492382714"
+      ],
+      "optionOrders": {
+        "q-1794492126979": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "q-1794492176460": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "q-1794492777675": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "q-1794492446396": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794491895396": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "q-1794492592299": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "q-1794491988488": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "q-1794492216865": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "q-1794492337608": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "q-1794492660781": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "q-1794492252416": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "q-1794492480790": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "q-1794492697191": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "q-1794492036972": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "q-1794492382714": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      "answers": {
+        "q-1794491895396": "1",
+        "q-1794491988488": "2",
+        "q-1794492036972": "2",
+        "q-1794492126979": "1",
+        "q-1794492176460": "2",
+        "q-1794492216865": "1",
+        "q-1794492252416": "1",
+        "q-1794492337608": "1",
+        "q-1794492382714": "2",
+        "q-1794492446396": "0",
+        "q-1794492480790": "2",
+        "q-1794492592299": "2",
+        "q-1794492660781": "2",
+        "q-1794492697191": "1",
+        "q-1794492777675": "2"
+      },
+      "answerFiles": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerFileNames": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "answerLinks": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "qScores": {
+        "q-1794491895396": 25,
+        "q-1794491988488": 25,
+        "q-1794492036972": 25,
+        "q-1794492126979": 25,
+        "q-1794492176460": 25,
+        "q-1794492216865": 25,
+        "q-1794492252416": 25,
+        "q-1794492337608": 25,
+        "q-1794492382714": 25,
+        "q-1794492446396": 0,
+        "q-1794492480790": 25,
+        "q-1794492592299": 25,
+        "q-1794492660781": 25,
+        "q-1794492697191": 25,
+        "q-1794492777675": 25
+      },
+      "qFeedbacks": {
+        "q-1794491895396": "Accurate.",
+        "q-1794491988488": "Accurate.",
+        "q-1794492036972": "Accurate.",
+        "q-1794492126979": "Accurate.",
+        "q-1794492176460": "Accurate.",
+        "q-1794492216865": "Accurate.",
+        "q-1794492252416": "Accurate.",
+        "q-1794492337608": "Accurate.",
+        "q-1794492382714": "Accurate.",
+        "q-1794492446396": "Incorrect option or keyword mismatch.",
+        "q-1794492480790": "Accurate.",
+        "q-1794492592299": "Accurate.",
+        "q-1794492660781": "Accurate.",
+        "q-1794492697191": "Accurate.",
+        "q-1794492777675": "Accurate."
+      },
+      "disputes": {
+        "q-1794491895396": "",
+        "q-1794491988488": "",
+        "q-1794492036972": "",
+        "q-1794492126979": "",
+        "q-1794492176460": "",
+        "q-1794492216865": "",
+        "q-1794492252416": "",
+        "q-1794492337608": "",
+        "q-1794492382714": "",
+        "q-1794492446396": "",
+        "q-1794492480790": "",
+        "q-1794492592299": "",
+        "q-1794492660781": "",
+        "q-1794492697191": "",
+        "q-1794492777675": ""
+      },
+      "generalNote": "Conceptual mastery is solid!",
+      "score": 93,
+      "graded": true,
+      "feedback": "Instant auto-graded successfully."
+    }
+  ]
+}

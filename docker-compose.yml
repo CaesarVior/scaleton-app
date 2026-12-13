@@ -1,0 +1,13 @@
+services:
+  scaleton:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: scaleton:latest
+    container_name: nivor-hosting-scaleton
+    restart: unless-stopped
+    ports:
+      - "4009:5000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./scaleton_db.json:/app/scaleton_db.json
